@@ -1,0 +1,3 @@
+- Change + and - info icons to arrows
+- use jquery to add and remove classes
+- if one class is expanded, the other should collapse
